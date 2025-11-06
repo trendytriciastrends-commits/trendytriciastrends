@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trendy Tricia's Trends</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background-color: #f7fdfb;
+      color: #333;
+    }
+
+    header {
+      background-color: #a4e1d3;
+      color: #fff;
+      text-align: center;
+      padding: 3rem 1rem;
+      border-bottom: 3px solid #7ccab8;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-style: italic;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      padding: 1.5rem;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      height: 180px;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      margin: 0.5rem 0;
+      color: #00796b;
+    }
+
+    .card a {
+      display: inline-block;
+      background-color: #7ccab8;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    .card a:hover {
+      background-color: #5cbfa8;
+    }
+
+    footer {
+      background-color: #a4e1d3;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+
+    footer h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .social-links a {
+      color: #fff;
+      margin: 0 10px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .social-links a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Trendy Tricia's Trends</h1>
+    <p>“Sharing my favorite finds and fabulous deals!”</p>
+  </header>
+
+  <main>
+    <section>
+      <h2 style="text-align:center; color:#00796b;">Featured Finds 🌸</h2>
+      <div class="grid">
+        <!-- Product 1 -->
+        <div class="card">
+          <img src="https://via.placeholder.com/300x180.png?text=Product+1" alt="Product 1">
+          <h3>Product Name 1</h3>
+          <a href="#">Shop Now</a>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card">
+          <img src="https://via.placeholder.com/300x180.png?text=Product+2" alt="Product 2">
+          <h3>Product Name 2</h3>
+          <a href="#">Shop Now</a>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card">
+          <img src="https://via.placeholder.com/300x180.png?text=Product+3" alt="Product 3">
+          <h3>Product Name 3</h3>
+          <a href="#">Shop Now</a>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="card">
+          <img src="https://via.placeholder.com/300x180.png?text=Product+4" alt="Product 4">
+          <h3>Product Name 4</h3>
+          <a href="#">Shop Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Connect with Me 💕</h2>
+    <div class="social-links">
+      <a href="#">Instagram</a> |
+      <a href="#">TikTok</a> |
+      <a href="#">YouTube</a>
+    </div>
+    <p style="margin-top:1rem; font-size:0.9rem;">© 2025 Trendy Tricia’s Trends</p>
+  </footer>
+</body>
+</html>
